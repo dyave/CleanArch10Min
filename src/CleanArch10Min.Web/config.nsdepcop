@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<NsDepCopConfig>
+    <Allowed From="*" To="*" />
+
+    <Disallowed From="CleanArch10Min.Web.Domain.*"
+				To="CleanArch10Min.Web.Infrastructure.*" />
+    
+    <Disallowed From="CleanArch10Min.Web.CartFeatures.*"
+				To="CleanArch10Min.Web.Infrastructure.*" />
+    
+    <Disallowed From="CleanArch10Min.Web.ProductFeatures.*"
+				To="CleanArch10Min.Web.Infrastructure.*" />
+    
+    <Disallowed From="CleanArch10Min.Web.Domain.OrderAggregate.*"
+				To="CleanArch10Min.Web.Domain.CartAggregate.*" />
+
+    <AnalyzerConfig>
+        <IssueKind Name="IllegalDependency" Severity="Error" />
+    </AnalyzerConfig>
+</NsDepCopConfig>
